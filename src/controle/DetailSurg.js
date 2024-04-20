@@ -30,7 +30,11 @@ const DetailSurg = ( props ) => {
             output += "-P0".concat(date.getMonth());
         }else output += "-P".concat(date.getMonth());
 
-        return output;
+        //return output;
+
+        //Période bidon pour le faire fonctionner
+        const periodeBidon ="2324-P10";
+        return periodeBidon;
     };
 
     useEffect(  () => {
