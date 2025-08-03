@@ -24,7 +24,7 @@ const Naissance = ( props ) => {
                         <Card.Description >Cesariennes:{  data[0].NBR_CESARIENNES }</Card.Description>
                         <Card.Description >Mort né:{  data[0].NBR_MORTINAISSANC }</Card.Description>
                     </Card.Content>
-                    <Card.Content extra><p><Icon name='clock outline' />{  data[0].DATE_PRODUCTION }</p></Card.Content>
+                    <Card.Content extra><p><Icon name='clock outline' />{  data[0].PERIODE }</p></Card.Content>
                 </Card> 
                 : undefined                 
         }

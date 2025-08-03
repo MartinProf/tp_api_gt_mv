@@ -2,33 +2,30 @@
   "name": "tp_api_gt_mv",
   "version": "0.1.0",
   "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"No test runner configured.\" && exit 0"
+  },
   "dependencies": {
     "@svgr/plugin-svgo": "^7.0.0",
-    "@svgr/webpack": "^7.0.0",
     "css-select": "^5.1.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-papaparse": "^4.1.0",
     "react-router-dom": "^6.22.3",
-    "react-scripts": "^5.0.1",
-    "resolve-url-loader": "^5.0.0",
     "semantic-ui-css": "^2.5.0",
     "semantic-ui-react": "^2.1.5",
     "svgo": "^3.0.2",
     "web-vitals": "^3.3.1"
   },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
-    "preinstall": "npx npm-force-resolutions"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.4.2",
+    "@testing-library/react": "^15.0.2",
+    "@testing-library/user-event": "^14.5.2",
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^5.4.19"
   },
   "browserslist": {
     "production": [
@@ -41,15 +38,5 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  },
-  "devDependencies": {
-    "@testing-library/jest-dom": "^6.4.2",
-    "@testing-library/react": "^15.0.2",
-    "@testing-library/user-event": "^14.5.2",
-    "npm-force-resolutions": "^0.0.10"
-  },
-  "resolutions": {
-    "nth-check": "^2.0.1",
-    "postcss": "^8.4.31"
   }
 }
